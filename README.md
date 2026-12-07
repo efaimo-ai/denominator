@@ -433,7 +433,7 @@ flowchart TD
 
 </details>
 
-In this skill's case, measured by [efaimo](https://github.com/efaimo-ai/efaimo) `weigh` (v0.6.2, 2026-11-16):
+In this skill's case, measured by [efaimo](https://github.com/efaimo-ai/efaimo) `weigh` (v0.7.0, 2026-12-07):
 **128 tokens always resident**, 1,314 when it triggers, 7,122 across 4 reference files if the agent reads to the end.
 
 <!-- /generated:pipeline -->
